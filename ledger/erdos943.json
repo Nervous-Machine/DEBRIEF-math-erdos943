@@ -118,6 +118,251 @@
     "EG3",
     "EG4"
    ]
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:33:14Z",
+   "provenance": {
+    "source": "public data of the Palomar registry, google-deepmind/formal-conjectures and the erdosproblems.com database"
+   },
+   "cycle": "external-2026-12-28",
+   "dated": "2026-12-28",
+   "kind": "replay",
+   "by": null,
+   "preregistered": {
+    "question": "What do other registries show about this claim today?",
+    "rule": "status read from each registry's public data, pinned by commit or entry id; no new checking",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "external": {
+      "palomar": {
+       "status": "registered",
+       "entries": [
+        {
+         "id": "PALOMAR-2026-12-11-000064",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064",
+         "title": "Sums of two powerful numbers: r(n) << n^(7/18 + epsilon) (towards Erdős Problem 943)",
+         "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+         "commit": "29f6743914fb2b75231495231e402984d274adab",
+         "published_at": "2026-12-11T22:32:44Z",
+         "authors": [
+          "Adam Haytoumi"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-18-000012",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012",
+         "title": "Erdős Problem 943 on sums of two powerful numbers",
+         "repository": "royvanrijn/jacobian-research",
+         "commit": "6f4b70168ca5613fe06c02062d35f09acc12c220",
+         "published_at": "2026-12-18T06:21:04Z",
+         "authors": [
+          "Roy van Rijn"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-20-000137",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000137",
+         "title": "Sums of two powerful numbers (Erdős Problem 943): the conjecture under the truncated Vojta inequality, Wigert's divisor bound, and a lower bound",
+         "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+         "commit": "9d2f1b475781e35c329af7263de99b16e992809e",
+         "published_at": "2026-12-20T19:20:04Z",
+         "authors": [
+          "Adam Haytoumi"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        }
+       ],
+       "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+       "id": "PALOMAR-2026-12-11-000064",
+       "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064",
+       "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+       "claimant": "Adam Haytoumi"
+      },
+      "formal_conjectures": {
+       "main_statement": "solved",
+       "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/943.lean",
+       "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+      },
+      "erdosproblems": {
+       "state": "open (Lean)",
+       "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+       "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+      }
+     }
+    }
+   },
+   "spoken": "What other registries showed on 2026-12-28. Palomar: Adam Haytoumi's formalisation registered 2026-12-11 (PALOMAR-2026-12-11-000064); Roy van Rijn's formalisation registered 2026-12-18 (PALOMAR-2026-12-18-000012); Adam Haytoumi's formalisation registered 2026-12-20 (PALOMAR-2026-12-20-000137). DeepMind formal-conjectures: main statement marked solved, linking a formal proof. erdosproblems.com: status open (Lean). None of these is a named human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": []
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:33:14Z",
+   "provenance": {
+    "source": "Palomar registry entry PALOMAR-2026-12-11-000064 (public data); recorded from public data, not submitted to this repository"
+   },
+   "kind": "rerun",
+   "cycle": "palomar-2026-12-11-000064",
+   "dated": "2026-12-11",
+   "by": "Palomar registry",
+   "preregistered": {
+    "question": "Does the formalisation prove its stated theorem, checked apart from its author?",
+    "rule": "Palomar's published policy: Comparator separates statement from proof; the exported proof is replayed through independent kernels; a language model judges the statement",
+    "predictions": [],
+    "commit": null,
+    "before_data": false,
+    "results": [
+     "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064"
+    ]
+   },
+   "outcome": {
+    "verdict": "confirmed",
+    "numbers": {
+     "palomar_id": "PALOMAR-2026-12-11-000064",
+     "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+     "commit": "29f6743914fb2b75231495231e402984d274adab",
+     "kernels": [
+      "con-ron",
+      "nanoda"
+     ],
+     "trust_level": "high",
+     "statement_review": "codex:gpt-6.2-sol (outcome neutral)",
+     "human_review": false
+    }
+   },
+   "spoken": "The Palomar registry registered Adam Haytoumi's formalisation (ahaytoumi97/erdos-943-seven-eighteenths) after replaying its proof through independent kernels; a language model judged the statement. This repository is pinned in this record. It is a machine check by a party other than the author, not a human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1"
+   ]
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:33:14Z",
+   "provenance": {
+    "source": "Palomar registry entry PALOMAR-2026-12-18-000012 (public data); recorded from public data, not submitted to this repository"
+   },
+   "kind": "rerun",
+   "cycle": "palomar-2026-12-18-000012",
+   "dated": "2026-12-18",
+   "by": "Palomar registry",
+   "preregistered": {
+    "question": "Does the formalisation prove its stated theorem, checked apart from its author?",
+    "rule": "Palomar's published policy: Comparator separates statement from proof; the exported proof is replayed through independent kernels; a language model judges the statement",
+    "predictions": [],
+    "commit": null,
+    "before_data": false,
+    "results": [
+     "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012"
+    ]
+   },
+   "outcome": {
+    "verdict": "confirmed",
+    "numbers": {
+     "palomar_id": "PALOMAR-2026-12-18-000012",
+     "repository": "royvanrijn/jacobian-research",
+     "commit": "6f4b70168ca5613fe06c02062d35f09acc12c220",
+     "kernels": [
+      "con-ron",
+      "nanoda"
+     ],
+     "trust_level": "high",
+     "statement_review": "codex:gpt-6.2-sol (outcome neutral)",
+     "human_review": false
+    }
+   },
+   "spoken": "The Palomar registry registered Roy van Rijn's formalisation (royvanrijn/jacobian-research) after replaying its proof through independent kernels; a language model judged the statement. This repository is pinned in this record. It is a machine check by a party other than the author, not a human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1"
+   ]
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:33:14Z",
+   "provenance": {
+    "source": "Palomar registry entry PALOMAR-2026-12-20-000137 (public data); recorded from public data, not submitted to this repository"
+   },
+   "kind": "rerun",
+   "cycle": "palomar-2026-12-20-000137",
+   "dated": "2026-12-20",
+   "by": "Palomar registry",
+   "preregistered": {
+    "question": "Does the formalisation prove its stated theorem, checked apart from its author?",
+    "rule": "Palomar's published policy: Comparator separates statement from proof; the exported proof is replayed through independent kernels; a language model judges the statement",
+    "predictions": [],
+    "commit": null,
+    "before_data": false,
+    "results": [
+     "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000137"
+    ]
+   },
+   "outcome": {
+    "verdict": "confirmed",
+    "numbers": {
+     "palomar_id": "PALOMAR-2026-12-20-000137",
+     "repository": "ahaytoumi97/erdos-943-seven-eighteenths",
+     "commit": "9d2f1b475781e35c329af7263de99b16e992809e",
+     "kernels": [
+      "con-ron",
+      "nanoda"
+     ],
+     "trust_level": "high",
+     "statement_review": "codex:gpt-6.2-sol (outcome neutral)",
+     "human_review": false
+    }
+   },
+   "spoken": "The Palomar registry registered Adam Haytoumi's formalisation (ahaytoumi97/erdos-943-seven-eighteenths) after replaying its proof through independent kernels; a language model judged the statement. This repository is pinned in this record. It is a machine check by a party other than the author, not a human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1"
+   ]
   }
  ],
  "findings": [],
@@ -134,10 +379,35 @@
    "audience": "briefing",
    "gap_id": "EG1",
    "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
-   "status": "proposed",
+   "status": "resolved_learned",
    "opened_cycle": 0,
    "priority": 1,
-   "history": [],
+   "history": [
+    {
+     "cycle": "palomar-2026-12-11-000064",
+     "hypothesis": "a party other than the claimant has machine-checked a pinned development",
+     "before_data": false,
+     "result": "Palomar replayed ahaytoumi97/erdos-943-seven-eighteenths at 29f6743 through independent kernels and registered it (PALOMAR-2026-12-11-000064)"
+    },
+    {
+     "cycle": "palomar-2026-12-18-000012",
+     "hypothesis": "a party other than the claimant has machine-checked a pinned development",
+     "before_data": false,
+     "result": "Palomar replayed royvanrijn/jacobian-research at 6f4b701 through independent kernels and registered it (PALOMAR-2026-12-18-000012)"
+    },
+    {
+     "cycle": "palomar-2026-12-20-000137",
+     "hypothesis": "a party other than the claimant has machine-checked a pinned development",
+     "before_data": false,
+     "result": "Palomar replayed ahaytoumi97/erdos-943-seven-eighteenths at 9d2f1b4 through independent kernels and registered it (PALOMAR-2026-12-20-000137)"
+    },
+    {
+     "cycle": "external-2026-12-28",
+     "hypothesis": "every pinned Lean development has an independent machine check",
+     "before_data": false,
+     "result": "every pinned Lean repository has a Palomar check; DEBRIEF defers to Palomar for machine checks; status -> resolved_learned"
+    }
+   ],
    "closes_with": [
     {
      "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
