@@ -1,0 +1,322 @@
+{
+ "missions": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "title": "The claimed solution of Erdős Problem #943 (how many ways a number is a sum of two powerful numbers)",
+   "kind": "audit",
+   "protocol_version": "0.1.0",
+   "claim_rule_met": false,
+   "label": "Erdős #943",
+   "area": "Number theory: powerful numbers",
+   "rests_on": "a preprint by one named author developed with AI assistants, a Lean development registered with the Palomar registry that uses a Lean theorem released by OpenAI, and a separate Lean development of a weaker bound",
+   "pods": [
+    "DEBRIEF-math-erdos943"
+   ],
+   "began": "2026-12-28",
+   "status": "active",
+   "record_quality": "full_ledger",
+   "record_note": "Opened at tier zero: the claim and its artifacts are pinned, the gaps are drawn, nothing has been run or read by Nervous Machine.",
+   "record_limits": [
+    "Nothing in this record has been checked by Nervous Machine or by anyone independent of the claimants; every item is an open gap."
+   ],
+   "scope_limits": [
+    "Nervous Machine keeps score of the checks; it does not check the mathematics line by line.",
+    "Public record through 2026-12-28."
+   ],
+   "opening": {
+    "spoken": "This record covers the claimed solution of Erdős problem #943: what has been claimed, what it rests on, and what would have to be checked by whom."
+   },
+   "short_version": {
+    "spoken": "A number is powerful if every prime dividing it divides it at least twice. Erdős asked whether the number of ways to write n as a sum of two powerful numbers grows more slowly than every power of n. In December 2026 Roy van Rijn published a preprint and registered a Lean development claiming it does. The Lean project uses a port of a theorem on joint radicals released by OpenAI. A few days earlier Adam Haytoumi registered a weaker, unconditional bound, and his repository still says the problem is open. No independent person has put their name to a reading. Everything here is open."
+   },
+   "what_happened": {
+    "spoken": "The claim was pinned from the public record: the problem page, the proof-claims thread, and every artifact the claimants made public, by commit or hash. Nothing was run. The gaps that follow are the checks still owed."
+   },
+   "implications": {
+    "rely_on": [],
+    "do_not_rely_on": [
+     {
+      "spoken": "the claimed solution as settled; nothing in it has standing yet",
+      "finding_ids": []
+     }
+    ],
+    "stop": [],
+    "new": []
+   },
+   "certainty_statement": {
+    "spoken": "Nothing is certified or accepted. Every item is open."
+   },
+   "sources": [
+    {
+     "kind": "problem",
+     "ref": "https://www.erdosproblems.com/943"
+    },
+    {
+     "kind": "url",
+     "ref": "https://hexagonmath.org/2612.02061v1"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/royvanrijn/jacobian-research at commit 677e96c0167556e0f25729eeb821ae7882ef0aff (2026-12-25); no licence file; 314 Lean files; no lakefile at the root"
+    },
+    {
+     "kind": "url",
+     "ref": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/ahaytoumi97/erdos-943-seven-eighteenths at commit 9d2f1b475781e35c329af7263de99b16e992809e (2026-12-20); licence present; terms not read; 11 Lean files; has a lakefile"
+    },
+    {
+     "kind": "formal statement (third party)",
+     "ref": "github.com/google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/943.lean at 017f9f77ee753c7a00de0171c9f73a19832b4e89"
+    }
+   ]
+  }
+ ],
+ "cycles": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "cycle": 0,
+   "dated": "2026-12-11 to 2026-12-28",
+   "kind": "replay",
+   "preregistered": {
+    "question": "What is on the public record about this claim?",
+    "rule": "no look-ahead; each event dated by its first public posting; artifacts pinned by commit or hash",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "claims": 2,
+     "artifacts": 4
+    }
+   },
+   "spoken": "Haytoumi's bound of exponent 7/18 was registered with the Palomar registry. Van Rijn's preprint was published on Hexagon, by his repository's account. Van Rijn's Lean development of the full statement was registered with the Palomar registry. Haytoumi registered the conjecture conditional on a truncated Vojta inequality. formal-conjectures marks the statement solved, citing van Rijn. The problem database reads open, with a Lean formalisation recorded.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1",
+    "EG2",
+    "EG3",
+    "EG4"
+   ]
+  }
+ ],
+ "findings": [],
+ "gaps": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG1",
+   "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 1,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+     "kind": "rerun",
+     "external": true,
+     "who_could_act": "anyone with a machine and a few hours"
+    }
+   ],
+   "spoken": "The claimant reports a Lean development that compiles with standard axioms only. Nobody outside the claimant has reported building it.",
+   "ask": {
+    "spoken": "A rerun of the Lean build on an independent machine, written down first."
+   },
+   "expected_signal": "a rerun cycle reporting build exit status, the sorry/admit scan and the axiom list for the main theorem",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG2",
+   "title": "Do the formal statements say what the problem asks?",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 2,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos943.erdos_943 in google-deepmind/formal-conjectures, then a human read of any difference",
+     "kind": "trace",
+     "external": true,
+     "who_could_act": "anyone who can read Lean; the two statements are public"
+    },
+    {
+     "what": "two independent mathematicians read the formal statement against the problem as posed and sign, or refuse",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area, about an hour with a reading guide"
+    }
+   ],
+   "spoken": "A Lean check establishes that the formal statement follows from its hypotheses. Whether that formal statement is the problem Erdős posed is a separate question that a person has to answer. A third-party formalization of the problem statement exists, so part of this can be compared by machine.",
+   "ask": {
+    "spoken": "A reading of the formal statement against the problem as posed, by someone who did not write it."
+   },
+   "expected_signal": "a trace cycle and two signed read cycles, or a refusal naming the difference",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG3",
+   "title": "No independent mathematician has reported reading the proof, and there is no referee report",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 3,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a read cycle by a mathematician in the area who is not an author, signing or refusing each main step",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area"
+    },
+    {
+     "what": "a referee report or journal acceptance, recorded by date",
+     "kind": "measurement",
+     "external": true,
+     "who_could_act": "a journal; the record notes the date when it happens"
+    }
+   ],
+   "spoken": "The claim is listed on the problem's page, which states that appearing there is no guarantee of correctness and that nobody associated with the site has examined it. No independent reading is on the public record.",
+   "ask": {
+    "spoken": "Someone in the field reads it and says, under their name, what holds and what does not."
+   },
+   "expected_signal": "a signed or refused read cycle; a dated referee report",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG4",
+   "title": "The Lean proof uses a theorem released by OpenAI that this register has not examined",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 4,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "the port is compared with OpenAI's released statement, its axioms are printed, and a named reader says what the result depends on",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "anyone who can build the project, then a number theorist"
+    }
+   ],
+   "spoken": "Van Rijn's Lean project includes a pinned port of OpenAI's Lean theorem on joint radicals. That theorem comes from the same December releases as the abc claim, which has its own record on this board with nothing yet run or read. If it is used as a proved Lean theorem, the kernel's acceptance covers it; what it rests on, and whether the port is the same statement, has not been looked at here.",
+   "ask": {
+    "spoken": "the port is compared with OpenAI's released statement, its axioms are printed, and a named reader says what the result depends on"
+   },
+   "expected_signal": "a rerun cycle printing the axioms of the main theorem, and a signed or refused read cycle on the dependency",
+   "resolution_by": "none registered"
+  }
+ ],
+ "anomalies": [],
+ "background": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Erdős Problem #943",
+   "spoken": "Let A be the set of powerful numbers, those n for which p dividing n implies p^2 divides n. Is the number of representations of n as a sum of two elements of A at most n^(o(1))? The claimed answer is yes.",
+   "source": "https://www.erdosproblems.com/943"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Proof claims on erdosproblems.com",
+   "spoken": "The site lets anyone list a claimed proof. Its own text says that appearing there is no guarantee of correctness and does not mean anyone associated with the site has examined it. A listed claim is where checking starts, not where it ends.",
+   "source": "https://hexagonmath.org/2612.02061v1"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Roy van Rijn",
+   "spoken": "A preprint, \"Erdős Problem 943 and the Asymptotics of Square-Full Triples\", and a Lean project whose only target is the formal-conjectures statement. By the repository's account the registry entry covers the upper bound for sums; the paper's further results on triples rely on written proofs. The result is one directory, results/square-full-sums-and-triples, of a larger repository; the count of Lean files is for the whole repository. The registry entry names an earlier snapshot, commit 6f4b70168ca5613fe06c02062d35f09acc12c220, which was not fetched here. The preprint was not reachable from this register and was not read.",
+   "source": "https://hexagonmath.org/2612.02061v1"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T04:39:50Z",
+   "mission_id": "erdos943-2026-12",
+   "pod": "DEBRIEF-math-erdos943",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Adam Haytoumi",
+   "spoken": "A weaker bound, at most n^(7/18 + epsilon), without conditions, and the full conjecture under a truncated form of Vojta's inequality taken as a hypothesis. The README states that the problem remains open and that this repository does not prove the conjecture.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064"
+  }
+ ],
+ "sessions": []
+}
